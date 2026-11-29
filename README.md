@@ -146,7 +146,7 @@ stops to prevent accidentally overwriting saved assignments.
 
 ## Demo Video
 
-The video walkthrough will be added before final submission.
+https://youtu.be/yzv8FQW30X8
 
 ## Author
 
